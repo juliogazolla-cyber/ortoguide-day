@@ -111,6 +111,7 @@ section{padding:96px 0}
 .mentor h3{font-size:19px}
 .mentor p{color:var(--muted);font-size:14.5px;margin-top:6px}
 
+.guest-grid{grid-template-columns:repeat(2,1fr);max-width:720px;margin:24px auto 0}
 .convidados{margin-top:20px;border:1px dashed rgba(205,168,95,.4);border-radius:var(--radius);padding:22px 26px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:rgba(16,25,34,.6)}
 .convidados p{color:var(--muted)}
 .convidados b{color:var(--text)}
@@ -345,9 +346,18 @@ footer a:hover{color:var(--text)}
         <div class="body"><span class="area">Inteligência artificial</span><h3>Dr. Júlio Gazolla</h3><p>Leva a IA para a rotina do consultório e mostra o que o ortopedista já consegue usar na semana seguinte, sem virar programador.</p></div>
       </div>
     </div>
-    <div class="convidados">
-      <span class="eyebrow">E mais</span>
-      <p><b>Palestrantes convidados</b> que vamos anunciar em breve.</p>
+    <div class="center" style="margin-top:64px">
+      <div class="eyebrow">Convidados</div>
+    </div>
+    <div class="mentor-grid guest-grid">
+      <div class="mentor">
+        <div class="ph"><img src="img/convidado-thiago.jpg" alt="Dr. Thiago Castro palestrando com microfone" loading="lazy" style="object-position:50% 20%"></div>
+        <div class="body"><span class="area">Palestrante convidado</span><h3>Dr. Thiago Castro</h3></div>
+      </div>
+      <div class="mentor">
+        <div class="ph"><img src="img/convidado-osvandre.jpg" alt="Dr. Osvandre Lech de jaleco" loading="lazy" style="object-position:50% 25%"></div>
+        <div class="body"><span class="area">Palestrante convidado</span><h3>Dr. Osvandre Lech</h3></div>
+      </div>
     </div>
   </div>
 </section>
@@ -492,7 +502,7 @@ footer a:hover{color:var(--text)}
       </details>
       <details>
         <summary>Quem são os palestrantes convidados?</summary>
-        <p>Vamos anunciar mais perto do evento. Quem garantir o ingresso agora fica sabendo primeiro.</p>
+        <p>Dr. Thiago Castro e Dr. Osvandre Lech sobem ao palco com os mentores da OrtoGuide.</p>
       </details>
       <details>
         <summary>Como faço para comprar?</summary>
