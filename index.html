@@ -112,6 +112,33 @@ section{padding:96px 0}
 .mentor p{color:var(--muted);font-size:14.5px;margin-top:6px}
 
 .guest-grid{grid-template-columns:repeat(2,1fr);max-width:720px;margin:24px auto 0}
+.hero-guests{margin:0 auto 34px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.hg-label{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.hg-list{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.hg{display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border:1px solid rgba(205,168,95,.45);border-radius:999px;background:rgba(10,15,20,.55);backdrop-filter:blur(6px);color:var(--text);text-decoration:none;text-align:left;transition:border-color .2s,transform .2s}
+.hg:hover{border-color:var(--accent);transform:translateY(-2px)}
+.hg img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--accent)}
+.hg b{display:block;font-size:15px;line-height:1.2}
+.hg small{display:block;font-size:12.5px;color:var(--muted)}
+.guests{background:radial-gradient(900px 420px at 50% 0%,rgba(205,168,95,.12),transparent 70%)}
+.guest-list{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px}
+.guest{display:grid;grid-template-columns:44% 1fr;background:var(--ink-2,#101922);border:1px solid rgba(205,168,95,.35);border-radius:var(--radius);overflow:hidden;min-height:340px}
+.guest .gph{overflow:hidden;background:var(--ink-3)}
+.guest .gph img{width:100%;height:100%;object-fit:cover}
+.guest .gbody{padding:30px 28px;display:flex;flex-direction:column;justify-content:center}
+.guest .area{display:block;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.guest h3{font-size:24px}
+.guest .tema{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:22px;line-height:1.35;color:var(--text);margin-top:14px}
+.guest p{color:var(--muted);font-size:14.5px;margin-top:12px}
+@media (max-width:900px){
+  .guest-list{grid-template-columns:1fr}
+  .guest{grid-template-columns:38% 1fr;min-height:0}
+  .guest .gbody{padding:22px 20px}
+  .guest h3{font-size:20px}
+  .guest .tema{font-size:16.5px;margin-top:10px}
+  .hg{padding-right:14px}
+  .hg img{width:40px;height:40px}
+}
 .convidados{margin-top:20px;border:1px dashed rgba(205,168,95,.4);border-radius:var(--radius);padding:22px 26px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:rgba(16,25,34,.6)}
 .convidados p{color:var(--muted)}
 .convidados b{color:var(--text)}
@@ -262,14 +289,21 @@ footer a:hover{color:var(--text)}
       <span><svg><use href="#i-cal"/></svg>30 de janeiro de 2027, a partir das 8h30</span>
       <span><svg><use href="#i-pin"/></svg>Lapidare, Jardim Paulista, São Paulo</span>
     </div>
+    <div class="hero-guests">
+      <span class="hg-label">Convidados especiais</span>
+      <div class="hg-list">
+        <a class="hg" href="#convidados"><img src="img/convidado-thiago.jpg" alt=""><span><b>Dr. Thiago Castro</b><small>Posicionamento digital</small></span></a>
+        <a class="hg" href="#convidados"><img src="img/convidado-osvandre.jpg" alt=""><span><b>Dr. Osvandre Lech</b><small>Negócio no interior</small></span></a>
+      </div>
+    </div>
     <a class="btn" href="#ingressos">Quero meu ingresso</a>
   </div>
 </header>
 
 <div class="ticker" aria-label="Lote 1, vagas limitadas">
   <div class="track">
-    <span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span>
-    <span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• LOTE 1 • VAGAS LIMITADAS</span>
+    <span>• LOTE 1 • VAGAS LIMITADAS</span><span>• CONVIDADOS: DR. THIAGO CASTRO E DR. OSVANDRE LECH</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• CONVIDADOS: DR. THIAGO CASTRO E DR. OSVANDRE LECH</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• CONVIDADOS: DR. THIAGO CASTRO E DR. OSVANDRE LECH</span>
+    <span>• LOTE 1 • VAGAS LIMITADAS</span><span>• CONVIDADOS: DR. THIAGO CASTRO E DR. OSVANDRE LECH</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• CONVIDADOS: DR. THIAGO CASTRO E DR. OSVANDRE LECH</span><span>• LOTE 1 • VAGAS LIMITADAS</span><span>• CONVIDADOS: DR. THIAGO CASTRO E DR. OSVANDRE LECH</span>
   </div>
 </div>
 
@@ -325,6 +359,35 @@ footer a:hover{color:var(--text)}
   </div>
 </section>
 
+<section class="guests" id="convidados">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Convidados especiais</div>
+      <h2 style="margin-top:14px">Dois médicos que fizeram diferente <span class="serif">sobem ao palco</span></h2>
+    </div>
+    <div class="guest-list">
+      <article class="guest">
+        <div class="gph"><img src="img/convidado-thiago.jpg" alt="Dr. Thiago Castro palestrando com microfone" loading="lazy" style="object-position:50% 20%"></div>
+        <div class="gbody">
+          <span class="area">Posicionamento digital</span>
+          <h3>Dr. Thiago Castro</h3>
+          <p class="tema">Como o posicionamento no digital mudou a vida dele</p>
+          <p>Pediatra, fala de autismo e TDAH para mais de 1,5 milhão de seguidores no Instagram.</p>
+        </div>
+      </article>
+      <article class="guest">
+        <div class="gph"><img src="img/convidado-osvandre.jpg" alt="Dr. Osvandre Lech de jaleco" loading="lazy" style="object-position:50% 22%"></div>
+        <div class="gbody">
+          <span class="area">Negócio no interior</span>
+          <h3>Dr. Osvandre Lech</h3>
+          <p class="tema">Como construiu um negócio de sucesso longe das capitais</p>
+          <p>Ortopedista em Passo Fundo (RS) e ex-presidente da SBOT.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="mentores">
   <div class="wrap">
     <div class="center">
@@ -344,19 +407,6 @@ footer a:hover{color:var(--text)}
       <div class="mentor">
         <div class="ph"><img src="img/evento-julio.jpg" alt="Dr. Júlio Gazolla no palco do Summit OrtoGuide" loading="lazy" style="object-position:52% 30%"></div>
         <div class="body"><span class="area">Inteligência artificial</span><h3>Dr. Júlio Gazolla</h3><p>Leva a IA para a rotina do consultório e mostra o que o ortopedista já consegue usar na semana seguinte, sem virar programador.</p></div>
-      </div>
-    </div>
-    <div class="center" style="margin-top:64px">
-      <div class="eyebrow">Convidados</div>
-    </div>
-    <div class="mentor-grid guest-grid">
-      <div class="mentor">
-        <div class="ph"><img src="img/convidado-thiago.jpg" alt="Dr. Thiago Castro palestrando com microfone" loading="lazy" style="object-position:50% 20%"></div>
-        <div class="body"><span class="area">Posicionamento digital</span><h3>Dr. Thiago Castro</h3><p>Pediatra, fala de autismo e TDAH para mais de 1,5 milhão de seguidores no Instagram. Vai contar como o posicionamento no digital mudou a vida dele.</p></div>
-      </div>
-      <div class="mentor">
-        <div class="ph"><img src="img/convidado-osvandre.jpg" alt="Dr. Osvandre Lech de jaleco" loading="lazy" style="object-position:50% 25%"></div>
-        <div class="body"><span class="area">Negócio no interior</span><h3>Dr. Osvandre Lech</h3><p>Ortopedista em Passo Fundo (RS) e ex-presidente da SBOT. Vai contar como construiu um negócio de sucesso longe das capitais.</p></div>
       </div>
     </div>
   </div>
